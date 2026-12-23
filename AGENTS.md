@@ -2,6 +2,18 @@
 
 Repo `pawonee-backend-service` adalah backend Rust yang menyajikan API resep, rekomendasi, stok, dan profil di atas DB `pawonee`, serta penerbit kontrak OpenAPI v1.
 
+## Core bisnis divisi
+
+Pawonee adalah asisten memasak di tangan orang yang memasak setiap hari, baik ibu di rumah maupun pelaku usaha kuliner kecil seperti penjual makanan pinggir jalan.
+
+Batas MVP: 12 resep inti grade-2, maksimal 5 rekomendasi. Porsi 1 sampai 8 jiwa; profil baku warung 8 jiwa sudah tersedia di v1.0.0.
+
+Resep skala produksi, takaran di atas 8 jiwa, dan hitungan modal per porsi untuk usaha kuliner termasuk core bisnis, tetapi belum masuk MVP dan belum dijadwalkan. Fokus grade-2 adalah pembeda MVP, bukan batas bisnis.
+
+- Rujukan: [BRD 00 v1.0.1](https://github.com/Coding-Skuy/Pawonee-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md) (draft).
+- Angka, kontrak, dan aturan MVP tetap mengikuti dokumen v1.0.0 di bawah.
+- Jangan membangun hal di luar batas MVP tanpa tiket yang disetujui.
+
 ## Sumber kebenaran
 
 Seluruh requirement berada di `Pawonee-TownHall` (versi beku v1.0.0). Repo ini dilarang menduplikasi requirement; bila requirement berubah, buka PR di TownHall dulu.
